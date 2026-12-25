@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     app_host: str = "127.0.0.1"
     app_port: int = 8000
     database_url: str = "sqlite:///./aquagrid.db"
-    cors_origins: str = "http://localhost:3000"
+    cors_origins: str = "http://localhost:3000,https://aquagrid-system.vercel.app"
     ai_provider: str = "local"
     ai_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash"
