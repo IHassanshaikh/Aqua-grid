@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ZONE-A",
+    "name": "Northgate",
+    "zone_type": "Residential",
+    "demand_m3_day": 20000,
+    "population": 140000,
+    "priority_weight": 0.9,
+    "lat": 24.8585,
+    "lon": 66.995,
+    "min_pressure_bar": 1.8,
+    "description": "Dense residential district west of the city centre."
+  },
+  {
+    "id": "ZONE-B",
+    "name": "Mercantile",
+    "zone_type": "Commercial",
+    "demand_m3_day": 15000,
+    "population": 70000,
+    "priority_weight": 0.8,
+    "lat": 24.87,
+    "lon": 67.03,
+    "min_pressure_bar": 1.8,
+    "description": "Central business and retail district."
+  },
+  {
+    "id": "ZONE-C",
+    "name": "Riverside",
+    "zone_type": "Residential",
+    "demand_m3_day": 18000,
+    "population": 125000,
+    "priority_weight": 0.9,
+    "lat": 24.842,
+    "lon": 67.018,
+    "min_pressure_bar": 1.8,
+    "description": "Mixed-density residential neighbourhood along the old riverbed."
+  },
+  {
+    "id": "ZONE-D",
+    "name": "Foundry",
+    "zone_type": "Industrial",
+    "demand_m3_day": 22000,
+    "population": 40000,
+    "priority_weight": 0.85,
+    "lat": 24.83,
+    "lon": 67.05,
+    "min_pressure_bar": 2.0,
+    "description": "Industrial estate with large continuous process-water demand."
+  },
+  {
+    "id": "ZONE-E",
+    "name": "Eastfield",
+    "zone_type": "Mixed",
+    "demand_m3_day": 10000,
+    "population": 60000,
+    "priority_weight": 0.85,
+    "lat": 24.8585,
+    "lon": 67.065,
+    "min_pressure_bar": 1.8,
+    "description": "Mixed residential and light commercial eastern district."
+  }
+]

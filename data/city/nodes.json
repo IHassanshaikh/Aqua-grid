@@ -1,0 +1,222 @@
+[
+  {
+    "id": "TP-01",
+    "name": "AquaCity Treatment Plant",
+    "asset_type": "treatment_plant",
+    "lat": 24.9,
+    "lon": 66.98,
+    "status": "active",
+    "capacity_m3_day": 90000,
+    "condition": 0.9,
+    "description": "Primary surface-water treatment works feeding the distribution network."
+  },
+  {
+    "id": "RES-01",
+    "name": "West Service Reservoir",
+    "asset_type": "reservoir",
+    "lat": 24.895,
+    "lon": 66.99,
+    "status": "active",
+    "storage_m3": 48000,
+    "storage_capacity_m3": 60000,
+    "condition": 0.86,
+    "description": "Balancing reservoir for the western and central supply zone."
+  },
+  {
+    "id": "RES-02",
+    "name": "East Service Reservoir",
+    "asset_type": "reservoir",
+    "lat": 24.885,
+    "lon": 67.06,
+    "status": "active",
+    "storage_m3": 22000,
+    "storage_capacity_m3": 35000,
+    "condition": 0.82,
+    "description": "Balancing reservoir serving the eastern industrial corridor."
+  },
+  {
+    "id": "PUMP-01",
+    "name": "West High-Lift Pump",
+    "asset_type": "pump",
+    "lat": 24.88,
+    "lon": 67.01,
+    "status": "active",
+    "capacity_m3_day": 60000,
+    "condition": 0.88,
+    "description": "Main high-lift pump from West Reservoir to Junction J1."
+  },
+  {
+    "id": "PUMP-02",
+    "name": "East High-Lift Pump",
+    "asset_type": "pump",
+    "lat": 24.875,
+    "lon": 67.045,
+    "status": "active",
+    "capacity_m3_day": 30000,
+    "condition": 0.8,
+    "description": "High-lift pump from East Reservoir to Junction J2."
+  },
+  {
+    "id": "PUMP-03",
+    "name": "East Standby Pump",
+    "asset_type": "pump",
+    "lat": 24.888,
+    "lon": 67.04,
+    "status": "standby",
+    "capacity_m3_day": 15000,
+    "condition": 0.84,
+    "description": "Standby pump that can supplement Junction J2 from East Reservoir."
+  },
+  {
+    "id": "J1",
+    "name": "Central Junction J1",
+    "asset_type": "junction",
+    "lat": 24.865,
+    "lon": 67.015,
+    "status": "active",
+    "condition": 0.85,
+    "description": "Distribution junction feeding Northgate, Mercantile and Riverside."
+  },
+  {
+    "id": "J2",
+    "name": "South-East Junction J2",
+    "asset_type": "junction",
+    "lat": 24.85,
+    "lon": 67.045,
+    "status": "active",
+    "condition": 0.82,
+    "description": "Distribution junction feeding Foundry and Eastfield."
+  },
+  {
+    "id": "SEN-ZA-FLOW",
+    "name": "Northgate Intake Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-A",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.8585,
+    "lon": 66.995,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZA-PRES",
+    "name": "Northgate Intake Pressure",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-A",
+    "sensor_type": "pressure",
+    "unit": "bar",
+    "lat": 24.8585,
+    "lon": 66.995,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZB-FLOW",
+    "name": "Mercantile Intake Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-B",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.87,
+    "lon": 67.03,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZB-PRES",
+    "name": "Mercantile Intake Pressure",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-B",
+    "sensor_type": "pressure",
+    "unit": "bar",
+    "lat": 24.87,
+    "lon": 67.03,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZC-FLOW",
+    "name": "Riverside Intake Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-C",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.842,
+    "lon": 67.018,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZC-PRES",
+    "name": "Riverside Intake Pressure",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-C",
+    "sensor_type": "pressure",
+    "unit": "bar",
+    "lat": 24.842,
+    "lon": 67.018,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZD-FLOW",
+    "name": "Foundry Intake Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-D",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.83,
+    "lon": 67.05,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZD-PRES",
+    "name": "Foundry Intake Pressure",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-D",
+    "sensor_type": "pressure",
+    "unit": "bar",
+    "lat": 24.83,
+    "lon": 67.05,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZE-FLOW",
+    "name": "Eastfield Intake Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-E",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.8585,
+    "lon": 67.065,
+    "status": "active"
+  },
+  {
+    "id": "SEN-ZE-PRES",
+    "name": "Eastfield Intake Pressure",
+    "asset_type": "sensor",
+    "parent_asset_id": "ZONE-E",
+    "sensor_type": "pressure",
+    "unit": "bar",
+    "lat": 24.8585,
+    "lon": 67.065,
+    "status": "active"
+  },
+  {
+    "id": "SEN-P01-FLOW",
+    "name": "West High-Lift Pump Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "PUMP-01",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.88,
+    "lon": 67.01,
+    "status": "active"
+  },
+  {
+    "id": "SEN-P02-FLOW",
+    "name": "East High-Lift Pump Flow",
+    "asset_type": "sensor",
+    "parent_asset_id": "PUMP-02",
+    "sensor_type": "flow",
+    "unit": "m3/h",
+    "lat": 24.875,
+    "lon": 67.045,
+    "status": "active"
+  }
+]
